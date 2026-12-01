@@ -33,14 +33,19 @@ The filtering is performed using the Blazor DataGrid's `FilterByColumnAsync` met
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `FilterMenu.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd blazor-datagrid-filter-by-multiple-keywords-using-filter-menu
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
